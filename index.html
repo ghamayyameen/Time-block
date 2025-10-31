@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TimeBlocker (PWA)</title>
+  <link rel="manifest" href="/manifest.json" />
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:12px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    input,button{padding:8px;margin:4px 0}
+    .task{border:1px solid #ddd;padding:8px;margin:8px 0;border-radius:6px}
+    .small{font-size:0.9rem;color:#444}
+    .row{display:flex;gap:8px;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TimeBlocker</h1>
+    <div>
+      <button id="installBtn">Install</button>
+      <button id="subscribeBtn">Enable Push</button>
+    </div>
+  </header>
+
+  <section>
+    <h2>Create Block</h2>
+    <input id="title" placeholder="Task title" />
+    <div class="row">
+      <label>Start <input id="start" type="datetime-local"/></label>
+      <label>End <input id="end" type="datetime-local"/></label>
+    </div>
+    <div class="row">
+      <button id="addBtn">Add Block</button>
+      <button id="clearBtn">Clear All</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Blocks</h2>
+    <div id="list"></div>
+  </section>
+
+  <script src="/app.js"></script>
+</body>
+</html>
